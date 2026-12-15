@@ -6,7 +6,7 @@ buildscript {
     dependencies {
         constraints {
             classpath("org.bouncycastle:bcprov-jdk18on:1.86")
-            classpath("org.bouncycastle:bcpkix-jdk18on:1.86")
+            classpath("org.bouncycastle:bcpkix-jdk18on:1.87")
             classpath("org.bouncycastle:bcutil-jdk18on:1.87")
             classpath("com.google.guava:guava:33.8.0-jre")
             classpath("org.bitbucket.b_c:jose4j:0.9.7")
@@ -28,7 +28,7 @@ subprojects {
     configurations.matching { it.name == "androidLintTool" }.configureEach {
         resolutionStrategy.force(
             "org.bouncycastle:bcprov-jdk18on:1.86",
-            "org.bouncycastle:bcpkix-jdk18on:1.86",
+            "org.bouncycastle:bcpkix-jdk18on:1.87",
             "org.bouncycastle:bcutil-jdk18on:1.87",
             "com.google.guava:guava:33.8.0-jre",
             "org.apache.commons:commons-lang3:3.22.0",
